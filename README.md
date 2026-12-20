@@ -1,6 +1,6 @@
 # k-db-firestore
 
-K0650 · 云端文档存储 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0650 · 云端文档存储 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Firestore 文档路径校验与读取器，严格校验偶分段文档路径（collection/doc/...）及非空分段，拒绝集合路径。
 
@@ -11,7 +11,7 @@ Firestore 文档路径校验与读取器，严格校验偶分段文档路径（c
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import db_firestore;`：
 
 ```sh
-k add kense-labs/k-db-firestore --version "^0.1.0"
+k add kense-labs/k-db-firestore --version "^0.1.1"
 k lock
 k audit
 ```
