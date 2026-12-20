@@ -1,4 +1,4 @@
-namespace core;
+namespace db_firestore_core;
 
 import std;
 
