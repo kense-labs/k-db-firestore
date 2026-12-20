@@ -14,5 +14,8 @@ fn main() {
     let bad = db_firestore::get_document(db, 3, "users/u1/orders");
     assert(!bad.ok && bad.rc == 2 && bad.req_id == 3);
     assert(db_firestore::firestore_diagnostic(bad.rc) == "document path must have non-empty even segments");
+    // edge coverage
+    let inv = db_firestore::get_document(db, 0, "users/u1");
+    assert(!inv.ok && inv.rc == 1 && db_firestore::firestore_diagnostic(inv.rc) == "invalid request id");
     print("E2E OK");
 }
